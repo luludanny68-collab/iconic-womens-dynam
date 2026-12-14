@@ -9,7 +9,7 @@ backend:
   # Do not place OAuth client secrets in this file.
 media_folder: "uploads"
 public_folder: "/uploads"
-site_url: "https://YOUR-SITE-NAME.netlify.app"
+site_url: https://poetic-empanada-24eed7.netlify.app
 display_url: "https://YOUR-SITE-NAME.netlify.app"
 logo_url: "/iconic-womens-dynam-logo.png"
 locale: "en"
