@@ -1,65 +1,98 @@
-# SETUP REQUIRED before the dashboard can publish.
-# Replace YOUR_GITHUB_USERNAME/YOUR_REPOSITORY with the actual GitHub repository.
 backend:
   name: github
   repo: luludanny68-collab/iconic-womens-dynam
   branch: main
-  use_graphql: true
-  # OAuth authentication must be configured for this Netlify site.
-  # Do not place OAuth client secrets in this file.
-media_folder: "uploads"
-public_folder: "/uploads"
-site_url: https://poetic-empanada-24eed7.netlify.app
-display_url: "https://YOUR-SITE-NAME.netlify.app"
-logo_url: "/iconic-womens-dynam-logo.png"
-locale: "en"
-editor:
-  preview: true
-publish_mode: editorial_workflow
+  base_url: https://api.netlify.com
+  auth_endpoint: auth
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+site_url: https://iconicwomensdynam.org
+display_url: https://iconicwomensdynam.org
+logo_url: /images/logo.webp
 collections:
-  - name: "success-stories"
+  - name: "stories"
     label: "Success Stories"
-    folder: "content/success-stories"
+    folder: "content/stories"
     create: true
-    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    slug: "{{slug}}"
     fields:
       - {label: "Title", name: "title", widget: "string"}
-      - {label: "Publication date", name: "date", widget: "datetime"}
+      - {label: "Date", name: "date", widget: "datetime"}
       - {label: "Summary", name: "summary", widget: "text"}
-      - {label: "Featured image", name: "image", widget: "image", required: false}
       - {label: "Story", name: "body", widget: "markdown"}
+      - {label: "Photograph", name: "image", widget: "image", required: false}
   - name: "events"
-    label: "Events & Market Days"
+    label: "Events and Market Days"
     folder: "content/events"
     create: true
-    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    slug: "{{slug}}"
     fields:
       - {label: "Event name", name: "title", widget: "string"}
       - {label: "Date", name: "date", widget: "datetime"}
-      - {label: "Event type", name: "event_type", widget: "select", options: ["Hustlers Fest", "Market Day Sales", "Other"]}
-      - {label: "Summary", name: "summary", widget: "text"}
-      - {label: "Photographs", name: "images", widget: "list", field: {label: "Photo", name: "photo", widget: "image"}, required: false}
-      - {label: "Video link", name: "video", widget: "string", required: false}
-      - {label: "Details", name: "body", widget: "markdown"}
+      - {label: "Location", name: "location", widget: "string", required: false}
+      - {label: "Description", name: "body", widget: "markdown"}
+      - {label: "Photograph", name: "image", widget: "image", required: false}
   - name: "newsletters"
     label: "Newsletters"
     folder: "content/newsletters"
     create: true
-    slug: "{{year}}-{{month}}-{{slug}}"
-    fields:
-      - {label: "Title", name: "title", widget: "string"}
-      - {label: "Issue date", name: "date", widget: "datetime"}
-      - {label: "Summary", name: "summary", widget: "text"}
-      - {label: "PDF edition", name: "pdf", widget: "file", required: false}
-      - {label: "Content", name: "body", widget: "markdown"}
-  - name: "updates"
-    label: "News & Field Reports"
-    folder: "content/updates"
-    create: true
-    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    slug: "{{slug}}"
     fields:
       - {label: "Title", name: "title", widget: "string"}
       - {label: "Date", name: "date", widget: "datetime"}
       - {label: "Summary", name: "summary", widget: "text"}
-      - {label: "Featured image", name: "image", widget: "image", required: false}
-      - {label: "Article", name: "body", widget: "markdown"}
+      - {label: "Content", name: "body", widget: "markdown"}
+      - {label: "PDF or document", name: "file", widget: "file", required: false}
+  - name: "news"
+    label: "News and Field Reports"
+    folder: "content/news"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label: "Title", name: "title", widget: "string"}
+      - {label: "Date", name: "date", widget: "datetime"}
+      - {label: "Category", name: "category", widget: "select", options: [News, Field Report, Announcement]}
+      - {label: "Content", name: "body", widget: "markdown"}
+      - {label: "Photograph", name: "image", widget: "image", required: false}
+  - name: "field_reports"
+    label: "Field Work and Field Reports"
+    folder: "content/field-reports"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label: "Report title", name: "title", widget: "string"}
+      - {label: "Activity date", name: "date", widget: "datetime"}
+      - {label: "Activity category", name: "category", widget: "select", options: [Outreach, Training, Meeting, Project Activity, Community Mobilisation, Other]}
+      - {label: "Province", name: "province", widget: "string", required: false}
+      - {label: "District", name: "district", widget: "string", required: false}
+      - {label: "Community or venue", name: "venue", widget: "string", required: false}
+      - {label: "Purpose and objectives", name: "purpose", widget: "text"}
+      - {label: "Activity description", name: "body", widget: "markdown"}
+      - {label: "People reached / participants", name: "participants", widget: "string", required: false}
+      - {label: "Outcomes and findings", name: "outcomes", widget: "text", required: false}
+      - {label: "Challenges", name: "challenges", widget: "text", required: false}
+      - {label: "Recommendations and follow-up", name: "follow_up", widget: "text", required: false}
+      - {label: "Photographs", name: "images", widget: "list", field: {label: "Photo", name: "photo", widget: "image"}, required: false}
+      - {label: "Consent confirmed", name: "consent_confirmed", widget: "boolean", default: false}
+  - name: "research"
+    label: "Research and Findings"
+    folder: "content/research"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label: "Title", name: "title", widget: "string"}
+      - {label: "Date", name: "date", widget: "datetime"}
+      - {label: "Research category", name: "category", widget: "string"}
+      - {label: "Summary", name: "summary", widget: "text"}
+      - {label: "Findings and recommendations", name: "body", widget: "markdown"}
+      - {label: "Supporting document", name: "file", widget: "file", required: false}
+  - name: "team"
+    label: "Our Team Profiles"
+    folder: "content/team"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label: "Name", name: "title", widget: "string"}
+      - {label: "Role", name: "role", widget: "string"}
+      - {label: "Biography", name: "body", widget: "markdown"}
+      - {label: "Photograph", name: "image", widget: "image", required: false}

@@ -1,0 +1,9 @@
+IWD CONTENT AREAS
+
+The public website now has dedicated sections for Field Work & Field Reports, Research & Findings, Success Stories, Newsletters & Publications, and News & Organisational Updates.
+
+To add a real report: open /admin/, sign in with an authorised editor account, choose Field Work and Field Reports, create a new entry, complete the activity details, upload approved photographs only where consent is confirmed, and save/publish according to IWD's editorial approval process.
+
+The public sections currently contain explanatory introductory text and honest empty-state notices. They do not invent past field reports, research findings, participant numbers or success stories. Actual submitted content will appear once entries are created and approved.
+
+Note: the current Decap CMS GitHub backend requires repository write access for editors. It does not by itself provide content-only member accounts.

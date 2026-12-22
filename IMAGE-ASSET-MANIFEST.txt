@@ -1,0 +1,25 @@
+IWD WEBSITE IMAGE ASSETS
+
+Homepage hero: images/homepage-community-photo.webp (original supplied group photograph)
+Founder: images/founder-gracious.webp (original supplied founder portrait)
+Logo: images/logo.webp (transparent supplied IWD logo; no coloured tile)
+Community gallery: images/community-gallery-01 through community-gallery-23 (23 supplied photographs)
+Additional existing team, activity and community images are retained in this package.
+
+
+December 2026 visual updates:
+- homepage-community-photo.webp now uses the uploaded group photograph with women and the IWD banner.
+- Community activities retain the meeting/learning-session photograph and use a community field image for ongoing work.
+- Team section now uses six different uploaded photographs rather than repeating the same group image.
+
+Additional photographs supplied 22 December 2026:
+- images/uploads/team-meeting-table.jpg
+- images/uploads/hustlers-fest-speaker.jpg
+- images/uploads/hustlers-fest-poster.jpg
+- images/uploads/team-boardroom-session.jpg
+- images/uploads/team-partnership-handshake.png
+- images/uploads/team-member-portrait-01.jpg
+- images/uploads/team-three-colleagues.jpg
+- images/uploads/team-meeting-discussion.jpg
+- images/uploads/team-member-portrait-02.jpg
+- images/uploads/team-member-portrait-03.jpg

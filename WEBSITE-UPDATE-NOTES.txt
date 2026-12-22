@@ -1,0 +1,18 @@
+IWD FULL WEBSITE UPDATE
+
+Updates in this package:
+- Added a responsive text-based organisational structure chart based on the supplied reference.
+- Added ICT OFFICER alongside EXECUTIVE PA as a support role under the Executive Director.
+- Market Day Sales activity card now uses the boardroom meeting photograph: images/community-gallery-03.jpg.
+- Ongoing Community Activities card now uses the outdoor village discussion photograph: images/community-event-04.webp.
+- No staff photographs are used in the organisational structure chart.
+- Existing website sections, CMS files, content folders, logo and image library are retained.
+
+Before publishing: preview the site on desktop and mobile, confirm all position titles and reporting lines with IWD leadership, and test the CMS sign-in.
+
+
+22 December 2026 – additional photographs supplied by IWD
+- Added new team meeting, boardroom, colleague, individual and partnership photographs to the existing Our Team gallery.
+- Added the supplied Hustlers Fest poster and event-speaker photograph to the community photo gallery.
+- Existing site copy, navigation, homepage image, founder photograph, organisational structure, styles and existing image assets were retained.
+- New team images use neutral captions because names and job titles have not yet been provided.

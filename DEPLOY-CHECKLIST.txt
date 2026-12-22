@@ -1,0 +1,8 @@
+IWD WEBSITE DEPLOYMENT CHECKLIST
+1. Keep a backup of the current GitHub repository before replacing files.
+2. Upload the contents of this package to the repository root (not the ZIP wrapper).
+3. Confirm Netlify deploys the main branch successfully.
+4. Preview the site on the Netlify URL before connecting/confirming the custom domain.
+5. Check the homepage photo, founder portrait, mobile navigation, dropdowns, contact details and all image paths.
+6. Test /admin/ login. GitHub backend access is repository-level; do not add members as collaborators unless they are trusted to edit the repository.
+7. Publish only after IWD approves the preview.
