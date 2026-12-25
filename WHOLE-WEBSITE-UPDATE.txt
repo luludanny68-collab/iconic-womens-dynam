@@ -1,0 +1,8 @@
+Whole-website design update — 23 December 2026
+
+- Extended the approved white-and-pink visual direction across the full website, not only the homepage.
+- Applied coordinated styling to the reach metrics, vision and mission, four pillars, theory of change, TUKALIKE, programmes, digital ecosystem, future direction, events and market activities, partnership section, governance chart, founder, community, team, field work, research, success stories, newsletters, updates, get-involved section, contact form and footer.
+- Preserved the existing HTML content, section order, navigation targets, image references, logo file, founder photo, and governance chart markup.
+- Homepage hero uses the existing IWD women-with-banner image: images/homepage-women-with-iwd-banner.webp.
+- Retained the three transparent Facebook, WhatsApp and YouTube header links.
+- No live deployment has been performed. Upload the contents of this package to the website repository/Netlify deploy source to publish.

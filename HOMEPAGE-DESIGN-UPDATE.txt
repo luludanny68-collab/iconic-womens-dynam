@@ -1,0 +1,10 @@
+Homepage design update — December 2026
+
+- Updated the homepage visual styling to follow the approved white-and-pink editorial reference.
+- Changed the hero background to the existing IWD photograph showing women holding the Iconic Women's Dynam banner.
+- Kept the existing organisation logo, homepage wording, page sections, and existing content.
+- Added transparent Facebook, WhatsApp, and YouTube icon links in the header using the supplied URLs.
+- Kept the website's section sequence and governance structure unchanged.
+- The homepage photo is an existing supplied project image; no faces have been edited.
+
+Preview image: rendered/homepage-design-preview.png (not part of the deploy package).

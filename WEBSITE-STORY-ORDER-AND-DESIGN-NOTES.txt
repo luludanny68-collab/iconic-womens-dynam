@@ -1,0 +1,8 @@
+IWD website polish — 23 December 2026
+
+Story-led section order requested by the organisation:
+Home; Who We Are; Our Reach (2,200+, four connected areas, Choma); Our Direction (Vision & Mission); Four Thematic Pillars; Theory of Change; TUKALIKE; Programmes & Initiatives; Digital Ecosystem; Future Direction; Events & Market Activities; Help Turn Our Community Priorities into Opportunities; Governance & Organisational Structure; Meet Our Founder; Meet Us in the Community; Our Team; Field Work & Field Reports; Research & Findings; Success Stories; Newsletters & Publications; News & Organisational Updates; Let’s Build Stronger Communities Together; Contact Us.
+
+The existing governance chart markup and role labels were retained. The chart connectors are styled as downward arrows. Feature and gallery photos are displayed with contain-fit rules to avoid cropping. The colour system uses purple, pink and white only.
+
+Please preview index.html locally before publishing.
