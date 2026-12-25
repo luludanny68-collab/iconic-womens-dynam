@@ -1,0 +1,7 @@
+IWD PHOTO QUALITY UPDATE
+
+The nine IWD/community image assets named iwd-* in the images folder have been enlarged to twice their original pixel dimensions using high-quality Lanczos resampling and gently sharpened for clearer display on larger screens and laptops.
+
+Original aspect ratios and image content are preserved. No faces, identities, clothing, scenes, or other image content have been generated or altered. Upscaling improves display dimensions and perceived sharpness but cannot recreate detail that was not present in the original photographs.
+
+Website layout, section order, text, navigation, logo, founder image, homepage banner image, and governance structure have not been intentionally changed in this photo-quality update.
